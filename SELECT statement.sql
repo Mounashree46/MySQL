@@ -14,7 +14,7 @@ birth_date
 FROM
 employee_demographics;
 
-#Perform math operations
+#To Perform math operations
 SELECT
 age,
 age+10
