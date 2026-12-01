@@ -1,24 +1,28 @@
 #WHERE Clause statement
 #It is used to filter records based on condition(rows of data)
 
+#comparison operators
+#greater than >
 SELECT *
 FROM
 employee_salary
 WHERE salary > 50000;
 
 
+#greater than equal to
 SELECT *
 FROM
 employee_salary
 WHERE salary >= 50000;
 
 
+#equal to 
 SELECT *
 FROM
 employee_demographics
 WHERE gender = 'Female';
 
-
+#not equal to
 SELECT *
 FROM
 employee_demographics
