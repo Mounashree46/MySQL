@@ -69,6 +69,7 @@ WHERE (first_name = 'Leslie' AND age = 44) OR age>55;
 -- two special characters a % and a _
 
 -- % means anything
+#name that starts with a 
 SELECT *
 FROM employee_demographics
 WHERE first_name LIKE 'a%';
@@ -79,6 +80,7 @@ FROM employee_demographics
 WHERE first_name LIKE '%a%';
 
 -- _ means a specific value
+#names that exactly should have 2 letters after a
 SELECT *
 FROM employee_demographics
 WHERE first_name LIKE 'a__';
