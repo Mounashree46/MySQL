@@ -1,4 +1,4 @@
-#WHERE Clause
+#WHERE Clause statement
 #It is used to filter records based on condition(rows of data)
 
 SELECT *
