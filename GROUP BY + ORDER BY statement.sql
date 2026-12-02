@@ -1,6 +1,6 @@
 #GROUP BY
 -- Group by groups together rows with the same values in specified columns
--- also allows running aggregated functions on them.
+-- It also allows running aggregated functions on them.
 
 -- when you use group by  you have to have the same columns you're grouping on in the group by statement
 
