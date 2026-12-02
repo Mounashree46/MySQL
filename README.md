@@ -1,28 +1,32 @@
 
 # MySQL Learning Journey 🐬
 
-This repository contains my MySQL learning notes, SQL queries, and practical examples as I progress from beginner to advanced concepts.
+This repository contains my MySQL learning notes, SQL queries, and practical examples as I learn SQL step by step.
 
 ## Topics Covered
 
-- MySQL Basics
-- Database and Table Commands
+### SQL Basics
+- Introduction to SQL
+- Creating and Managing Databases
+- Creating Tables
+- Inserting Data
 - SELECT Statements
-- INSERT, UPDATE and DELETE
-- SQL Constraints
-- Joins
+- WHERE Clause
+- LIKE Operator
+- GROUP BY
+- ORDER BY
 - Aggregate Functions
-- Subqueries
-- Window Functions
+- HAVING Clause
+- LIMIT
+- Aliasing
 
 ## Tools Used
-
 - MySQL Community Server
 - MySQL Workbench
 - GitHub
 
 ## Purpose
 
-To learn MySQL, practise SQL queries, and build strong database skills for Data Analytics.
+To learn SQL, practise queries, and build a strong foundation in Data Analytics.
 
 **Learning, Practising and Growing! 🚀**
