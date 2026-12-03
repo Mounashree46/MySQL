@@ -22,7 +22,9 @@ This repository contains my MySQL learning notes, SQL queries, and practical exa
 
 ### SQL Intermediate Topics
 - Joins
+  * Inner Join, Outer Joins(left join,right join), Self Join
 - Unions
+  * UNION DISTINCT, UNION ALL
 
 ## Tools Used
 - MySQL Community Server
