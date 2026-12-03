@@ -40,7 +40,7 @@ FROM employee_salary
 
 -- Real world use case
 
-# The Parks department is trying to cut their budget and wants to identify older employees they can push out or high paid employees who they can reduce pay or push out
+# The Parks department is trying to cut their budget and wants to identify older employees they can push out and also  high paid employees who they can reduce pay or push out
 -- let's create some queries to help with this
 
 SELECT first_name, last_name , 'Old Man' AS Label
