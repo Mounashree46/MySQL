@@ -20,6 +20,10 @@ This repository contains my MySQL learning notes, SQL queries, and practical exa
 - LIMIT
 - Aliasing
 
+### SQL Intermediate Topics
+- Joins
+- Unions
+
 ## Tools Used
 - MySQL Community Server
 - MySQL Workbench
