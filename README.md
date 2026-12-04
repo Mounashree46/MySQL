@@ -25,6 +25,8 @@ This repository contains my MySQL learning notes, SQL queries, and practical exa
   * Inner Join, Outer Joins(left join,right join), Self Join
 - Unions
   * UNION DISTINCT, UNION ALL
+- String Functions
+- Case Statements
 
 ## Tools Used
 - MySQL Community Server
