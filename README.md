@@ -27,6 +27,11 @@ This repository contains my MySQL learning notes, SQL queries, and practical exa
   * UNION DISTINCT, UNION ALL
 - String Functions
 - Case Statements
+- Subqueries
+- Window Functions
+  * ROW_NUMBER()
+  * RANK()
+  * DENSE_RANK()
 
 ## Tools Used
 - MySQL Community Server
