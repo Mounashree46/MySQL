@@ -33,8 +33,13 @@ This repository contains my MySQL learning notes, SQL queries, and practical exa
   * RANK()
   * DENSE_RANK()
 
+### SQL Advanced Topics
+- CTEs
+- Temporary Tables
+- Stored Procedures
+- Triggers and Events
+
 ## Tools Used
-- MySQL Community Server
 - MySQL Workbench
 - GitHub
 
