@@ -39,6 +39,9 @@ This repository contains my MySQL learning notes, SQL queries, and practical exa
 - Stored Procedures
 - Triggers and Events
 
+### Portfolio Projects
+- 1. Data Cleaning
+
 ## Tools Used
 - MySQL Workbench
 - GitHub
