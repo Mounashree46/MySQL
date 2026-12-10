@@ -41,6 +41,7 @@ This repository contains my MySQL learning notes, SQL queries, and practical exa
 
 ### Portfolio Projects
 - 1. Data Cleaning
+  2. Exploratory Data Analysis
 
 ## Tools Used
 - MySQL Workbench
